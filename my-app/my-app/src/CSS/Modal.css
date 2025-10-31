@@ -1,0 +1,15 @@
+input
+{
+    margin:20px
+}
+.cancel
+{
+    color:#0AAD0A;
+   
+    border: 2px solid #0AAD0A;
+}
+.cancel:hover
+{
+           color:white;
+           background-color: #0AAD0A;
+}

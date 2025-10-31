@@ -1,0 +1,51 @@
+*
+{
+  
+    box-sizing: border-box;
+}
+.dashboard .img_box
+{
+    position: absolute;
+    width: 650px;
+    top:5%;
+    padding: 25px;
+}
+.card
+{
+    height: 150px;
+    width: 350px;
+  
+    padding: 20px;
+    
+
+
+}
+.social_box
+{
+    background-color: "#CCE1FE";
+    border-radius: 50%;
+    /* margin: auto; */
+    padding: 10px;
+}
+.dashboard a
+{
+    text-decoration: none;
+    padding: 10px;
+    width:200px;
+ margin:10px;
+    color:#889397
+}
+.dashboard .menu:hover
+{
+       background-color: #CEEFCE;
+       color:black
+}
+.box 
+{
+    background-color: #CEEFCE;
+    padding: 10px;
+    width:200px;
+    margin: 40px;
+    color:#889397
+
+}

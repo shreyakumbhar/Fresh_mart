@@ -1,0 +1,20 @@
+*
+{
+    box-sizing: border-box;
+}
+
+.signup .button
+{
+    padding:10px;
+    background-color:#0A930A ;
+    border: none;
+    
+    border-radius: 10px;
+    color:white;
+    margin-left: 20px;
+
+}
+.signup label
+{
+    margin-left: 20px;
+}

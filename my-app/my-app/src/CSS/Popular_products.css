@@ -1,0 +1,32 @@
+.p_card:hover
+{
+     border: 1px solid #099309 !important;
+     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.p_card:hover li
+{
+   opacity: 1;
+}
+li 
+{
+    position: absolute;
+    top: 45%;
+    left: 15%;
+    opacity: 0;
+
+}
+.icons i{
+    height: 35px;
+    width: 35px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 2px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+   
+}
+.icons i:hover
+{
+       background-color: #099309;
+       color: white;
+}

@@ -1,0 +1,26 @@
+ .address
+{
+    border:2px solid #0AAD0A;
+    border-radius: 5px;
+    background-color: white;
+    color:#0AAD0A
+}
+.address:hover
+{
+    background-color:#0AAD0A;
+    color:white
+}
+.payment p
+{
+    margin-left: 22px;
+    
+}
+.payment label
+{
+    font-weight: 600;
+    
+}
+.payment input
+{
+    margin-right: 20px;
+}
